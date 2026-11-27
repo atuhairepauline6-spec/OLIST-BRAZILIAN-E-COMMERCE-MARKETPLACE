@@ -1,0 +1,17 @@
+# Python 3.13 dependencies for ecommerce.ipynb (Olist Brazilian E-Commerce Analysis & ML)
+
+# Core data manipulation & numerical computing
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.15.2
+
+# Visualization
+matplotlib==3.10.1
+
+# Machine learning & model serialization
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Jupyter / notebook execution runtime
+ipython==9.1.0
+ipykernel==7.2.0
